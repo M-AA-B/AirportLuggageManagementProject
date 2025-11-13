@@ -1,0 +1,30 @@
+2025-11-13T19:50:45.668631500+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-13T19:50:45.673630800+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-13T19:50:45.689633600+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T19:50:45.691632100+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-13T19:50:45.701631400+01:00 [INFO] [system:system | System] System started
+2025-11-13T19:50:45.707634+01:00 [ERROR] [system:system | System] Demo error: testing log levels
+2025-11-13T19:59:05.352574100+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-13T19:59:05.357572200+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-13T19:59:05.370576+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T19:59:05.374576300+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-13T19:59:05.386573900+01:00 [INFO] [system:system | System] System started
+2025-11-13T19:59:05.390579100+01:00 [ERROR] [system:system | System] Demo error: testing log levels
+2025-11-13T20:26:07.542059200+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-13T20:26:07.544058700+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-13T20:26:07.554060+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:26:07.555058200+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-13T20:26:07.560072900+01:00 [INFO] [system:system | System] System started
+2025-11-13T20:26:07.564058400+01:00 [ERROR] [system:system | System] Demo error: testing log levels
+2025-11-13T20:36:59.427438300+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-13T20:36:59.429435700+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-13T20:36:59.442436500+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:36:59.443434500+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-13T20:36:59.449435500+01:00 [INFO] [system:system | System] System started
+2025-11-13T20:36:59.453433500+01:00 [ERROR] [system:system | System] Demo error: testing log levels
+2025-11-13T20:37:12.968608700+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-13T20:37:12.969606600+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-13T20:37:12.980610700+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:37:12.982607500+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-13T20:37:12.992606500+01:00 [INFO] [system:system | System] System started
+2025-11-13T20:37:12.996605400+01:00 [ERROR] [system:system | System] Demo error: testing log levels

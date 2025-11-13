@@ -1,0 +1,18 @@
+2025-11-07T12:31:28.689258600+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-07T12:31:28.691260100+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-07T12:31:28.701271900+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-07T12:31:28.703267500+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:31:28.714266600+01:00 [INFO] [system:system | System] System started
+2025-11-07T12:31:28.720260600+01:00 [ERROR] [system:system | System] Demo error: testing log levels
+2025-11-07T12:35:16.824932600+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-07T12:35:16.835935800+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-07T12:35:16.884939+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-07T12:35:16.885938600+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:35:16.906934400+01:00 [INFO] [system:system | System] System started
+2025-11-07T12:35:16.915938+01:00 [ERROR] [system:system | System] Demo error: testing log levels
+2025-11-07T12:39:50.075840700+01:00 [INFO] [system:system | System] Placed luggage BG998877 at CONVEYOR-1
+2025-11-07T12:39:50.080841100+01:00 [INFO] [system:system | System] Placed luggage BG111222 at VEHICLE:TUG-07
+2025-11-07T12:39:50.095842500+01:00 [INFO] [system:system | System] Enqueued Task{id='T1', type=LOAD, status=PENDING, payload={flight=LH123, bag=BG998877}}
+2025-11-07T12:39:50.096839300+01:00 [INFO] [system:system | System] Enqueued Task{id='T2', type=TRANSFER, status=PENDING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:39:50.104841100+01:00 [INFO] [system:system | System] System started
+2025-11-07T12:39:50.109838800+01:00 [ERROR] [system:system | System] Demo error: testing log levels

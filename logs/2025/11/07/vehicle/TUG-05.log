@@ -1,0 +1,6 @@
+2025-11-07T12:31:33.622395100+01:00 [INFO] [vehicle:TUG-05 | Tug 5] Task RUNNING: Task{id='SIM-5', type=TRANSFER, status=RUNNING, payload={flight=LH901, from=CONV-1, to=BAY-5}}
+2025-11-07T12:31:34.717111500+01:00 [INFO] [vehicle:TUG-05 | Tug 5] Task RUNNING: Task{id='SIM-13', type=TRANSFER, status=RUNNING, payload={flight=LH100, from=CONV-3, to=BAY-1}}
+2025-11-07T12:31:35.224308400+01:00 [INFO] [vehicle:TUG-05 | Tug 5] Task DONE: Task{id='SIM-5', type=TRANSFER, status=DONE, payload={flight=LH901, from=CONV-1, to=BAY-5}} (dur=16 min)
+2025-11-07T12:31:36.219494+01:00 [INFO] [vehicle:TUG-05 | Tug 5] Task DONE: Task{id='SIM-13', type=TRANSFER, status=DONE, payload={flight=LH100, from=CONV-3, to=BAY-1}} (dur=15 min)
+2025-11-07T12:39:55.258846+01:00 [INFO] [vehicle:TUG-05 | Tug 5] Task RUNNING: Task{id='SIM-5', type=LOAD, status=RUNNING, payload={flight=LH162}}
+2025-11-07T12:39:56.665844300+01:00 [INFO] [vehicle:TUG-05 | Tug 5] Task DONE: Task{id='SIM-5', type=LOAD, status=DONE, payload={flight=LH162}} (dur=14 min)

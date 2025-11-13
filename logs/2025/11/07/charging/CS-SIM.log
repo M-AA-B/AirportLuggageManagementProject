@@ -1,0 +1,88 @@
+2025-11-07T12:31:33.414396300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 arrived (arr=2 min, batt=20%, plan charge 80 min) — earliest station free at 0 min (cs=1)
+2025-11-07T12:31:33.417397900+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 waited 0 minutes. (cs=1)
+2025-11-07T12:31:33.419397100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 START charge at 2' for 80' (to 100%) on cs=1.
+2025-11-07T12:31:33.420408+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 END charge at 82' (100%) on cs=1.
+2025-11-07T12:31:33.424398300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 arrived (arr=3 min, batt=48%, plan charge 52 min) — earliest station free at 0 min (cs=2)
+2025-11-07T12:31:33.425398200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 waited 0 minutes. (cs=2)
+2025-11-07T12:31:33.438397+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 START charge at 3' for 52' (to 100%) on cs=2.
+2025-11-07T12:31:33.440396900+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 END charge at 55' (100%) on cs=2.
+2025-11-07T12:31:33.441398800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 arrived (arr=7 min, batt=47%, plan charge 53 min) — earliest station free at 0 min (cs=3)
+2025-11-07T12:31:33.443398800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 waited 0 minutes. (cs=3)
+2025-11-07T12:31:33.447411300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 START charge at 7' for 53' (to 100%) on cs=3.
+2025-11-07T12:31:33.448397700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 END charge at 60' (100%) on cs=3.
+2025-11-07T12:31:33.449396300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 arrived (arr=8 min, batt=43%, plan charge 57 min) — earliest station free at 0 min (cs=4)
+2025-11-07T12:31:33.451398800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 waited 0 minutes. (cs=4)
+2025-11-07T12:31:33.453397300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 START charge at 8' for 57' (to 100%) on cs=4.
+2025-11-07T12:31:33.454396400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 END charge at 65' (100%) on cs=4.
+2025-11-07T12:31:33.456397500+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 arrived (arr=11 min, batt=81%, plan charge 19 min) — earliest station free at 55 min (cs=2)
+2025-11-07T12:31:33.457402+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-04 waited 44 minutes (>=15). (cs=2)
+2025-11-07T12:31:33.459407700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 START charge at 55' for 19' (to 100%) on cs=2.
+2025-11-07T12:31:33.460398300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 END charge at 74' (100%) on cs=2.
+2025-11-07T12:31:33.462400700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-07 arrived (arr=13 min, batt=67%, plan charge 33 min) — earliest station free at 60 min (cs=3)
+2025-11-07T12:31:33.463400900+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-07 waited 47 minutes (>=15). (cs=3)
+2025-11-07T12:31:33.464398700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-07 START charge at 60' for 33' (to 100%) on cs=3.
+2025-11-07T12:31:33.465397700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-07 END charge at 93' (100%) on cs=3.
+2025-11-07T12:31:33.466396500+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 arrived (arr=15 min, batt=66%, plan charge 34 min) — earliest station free at 65 min (cs=4)
+2025-11-07T12:31:33.467395700+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-03 waited 50 minutes (>=15). (cs=4)
+2025-11-07T12:31:33.468396400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 START charge at 65' for 34' (to 100%) on cs=4.
+2025-11-07T12:31:33.470396700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 END charge at 99' (100%) on cs=4.
+2025-11-07T12:31:33.471396500+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-08 arrived (arr=20 min, batt=73%, plan charge 27 min) — earliest station free at 74 min (cs=2)
+2025-11-07T12:31:33.472395200+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-08 waited 54 minutes (>=15). (cs=2)
+2025-11-07T12:31:33.474396400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-08 START charge at 74' for 27' (to 100%) on cs=2.
+2025-11-07T12:31:33.476396400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-08 END charge at 101' (100%) on cs=2.
+2025-11-07T12:35:21.321119200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 arrived (arr=1 min, batt=71%, plan charge 29 min) — earliest station free at 0 min (cs=1)
+2025-11-07T12:35:21.323115300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 waited 0 minutes. (cs=1)
+2025-11-07T12:35:21.325116200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 START charge at 1' for 29' (to 100%) on cs=1.
+2025-11-07T12:35:21.326117300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 END charge at 30' (100%) on cs=1.
+2025-11-07T12:35:21.329118200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 arrived (arr=3 min, batt=29%, plan charge 71 min) — earliest station free at 0 min (cs=2)
+2025-11-07T12:35:21.331114300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 waited 0 minutes. (cs=2)
+2025-11-07T12:35:21.334114600+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 START charge at 3' for 71' (to 100%) on cs=2.
+2025-11-07T12:35:21.337122900+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 END charge at 74' (100%) on cs=2.
+2025-11-07T12:35:21.339119100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 arrived (arr=10 min, batt=12%, plan charge 88 min) — earliest station free at 0 min (cs=3)
+2025-11-07T12:35:21.340115100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 waited 0 minutes. (cs=3)
+2025-11-07T12:35:21.342119200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 START charge at 10' for 88' (to 100%) on cs=3.
+2025-11-07T12:35:21.343117500+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 END charge at 98' (100%) on cs=3.
+2025-11-07T12:35:21.345115400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 arrived (arr=14 min, batt=18%, plan charge 82 min) — earliest station free at 30 min (cs=1)
+2025-11-07T12:35:21.346116100+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-04 waited 16 minutes (>=15). (cs=1)
+2025-11-07T12:35:21.347115700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 START charge at 30' for 82' (to 100%) on cs=1.
+2025-11-07T12:35:21.348115100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 END charge at 112' (100%) on cs=1.
+2025-11-07T12:39:55.124848400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 arrived (arr=1 min, batt=30%, plan charge 70 min) — earliest station free at 0 min (cs=1)
+2025-11-07T12:39:55.125839600+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 waited 0 minutes. (cs=1)
+2025-11-07T12:39:55.126842200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 START charge at 1' for 70' (to 100%) on cs=1.
+2025-11-07T12:39:55.127840300+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 END charge at 71' (100%) on cs=1.
+2025-11-07T12:39:55.130841200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 arrived (arr=4 min, batt=89%, plan charge 11 min) — earliest station free at 0 min (cs=2)
+2025-11-07T12:39:55.131839900+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 waited 0 minutes. (cs=2)
+2025-11-07T12:39:55.134845200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 START charge at 4' for 11' (to 100%) on cs=2.
+2025-11-07T12:39:55.136849100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-05 END charge at 15' (100%) on cs=2.
+2025-11-07T12:39:55.138839800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 arrived (arr=6 min, batt=15%, plan charge 85 min) — earliest station free at 15 min (cs=2)
+2025-11-07T12:39:55.140839800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 waited 9 minutes. (cs=2)
+2025-11-07T12:39:55.141842800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 START charge at 15' for 85' (to 100%) on cs=2.
+2025-11-07T12:39:55.143841500+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-06 END charge at 100' (100%) on cs=2.
+2025-11-07T12:39:55.144842+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 arrived (arr=8 min, batt=66%, plan charge 34 min) — earliest station free at 71 min (cs=1)
+2025-11-07T12:39:55.145842500+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-04 waited 63 minutes (>=15). (cs=1)
+2025-11-07T12:39:55.147842100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 START charge at 71' for 34' (to 100%) on cs=1.
+2025-11-07T12:39:55.148841600+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-04 END charge at 105' (100%) on cs=1.
+2025-11-07T12:39:55.149841100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 arrived (arr=10 min, batt=34%, plan charge 66 min) — earliest station free at 100 min (cs=2)
+2025-11-07T12:39:55.152840800+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-03 waited 90 minutes (>=15). (cs=2)
+2025-11-07T12:39:55.153844100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 START charge at 100' for 66' (to 100%) on cs=2.
+2025-11-07T12:39:55.154840700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 END charge at 166' (100%) on cs=2.
+2025-11-07T12:39:55.156843800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 arrived (arr=15 min, batt=78%, plan charge 22 min) — earliest station free at 105 min (cs=1)
+2025-11-07T12:39:55.157839900+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-01 waited 90 minutes (>=15). (cs=1)
+2025-11-07T12:39:55.160845400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 START charge at 105' for 22' (to 100%) on cs=1.
+2025-11-07T12:39:55.162841400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 END charge at 127' (100%) on cs=1.
+2025-11-07T12:39:55.163843100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-07 arrived (arr=20 min, batt=11%, plan charge 89 min) — earliest station free at 127 min (cs=1)
+2025-11-07T12:39:55.165843900+01:00 [WARN] [charging:CS-SIM | Charger Simulator] AGV TUG-07 waited 107 minutes (>=15). (cs=1)
+2025-11-07T12:39:55.166839+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-07 START charge at 127' for 89' (to 100%) on cs=1.
+2025-11-07T12:39:55.168842400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-07 END charge at 216' (100%) on cs=1.
+2025-11-07T12:42:03.161600700+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 arrived (arr=0 min, batt=43%, plan charge 57 min) — earliest station free at 0 min (cs=1)
+2025-11-07T12:42:03.162603+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 waited 0 minutes. (cs=1)
+2025-11-07T12:42:03.163604+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 START charge at 0' for 57' (to 100%) on cs=1.
+2025-11-07T12:42:03.164600100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-01 END charge at 57' (100%) on cs=1.
+2025-11-07T12:42:03.165600400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 arrived (arr=10 min, batt=49%, plan charge 51 min) — earliest station free at 0 min (cs=2)
+2025-11-07T12:42:03.168609400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 waited 0 minutes. (cs=2)
+2025-11-07T12:42:03.170603200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 START charge at 10' for 51' (to 100%) on cs=2.
+2025-11-07T12:42:03.171602200+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-03 END charge at 61' (100%) on cs=2.
+2025-11-07T12:42:03.172602900+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 arrived (arr=12 min, batt=34%, plan charge 66 min) — earliest station free at 0 min (cs=3)
+2025-11-07T12:42:03.173603100+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 waited 0 minutes. (cs=3)
+2025-11-07T12:42:03.174603800+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 START charge at 12' for 66' (to 100%) on cs=3.
+2025-11-07T12:42:03.175601400+01:00 [INFO] [charging:CS-SIM | Charger Simulator] AGV TUG-02 END charge at 78' (100%) on cs=3.

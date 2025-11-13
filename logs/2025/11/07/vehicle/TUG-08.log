@@ -1,0 +1,2 @@
+2025-11-07T12:31:33.624399900+01:00 [INFO] [vehicle:TUG-08 | Tug 8] Task RUNNING: Task{id='SIM-8', type=TRANSFER, status=RUNNING, payload={flight=LH571, from=CONV-2, to=BAY-6}}
+2025-11-07T12:31:34.626100200+01:00 [INFO] [vehicle:TUG-08 | Tug 8] Task DONE: Task{id='SIM-8', type=TRANSFER, status=DONE, payload={flight=LH571, from=CONV-2, to=BAY-6}} (dur=10 min)

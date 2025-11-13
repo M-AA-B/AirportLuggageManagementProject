@@ -1,0 +1,8 @@
+2025-11-07T12:31:33.613394300+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task RUNNING: Task{id='SIM-4', type=TRANSFER, status=RUNNING, payload={flight=LH966, from=CONV-4, to=BAY-4}}
+2025-11-07T12:31:34.627100800+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task RUNNING: Task{id='SIM-12', type=TRANSFER, status=RUNNING, payload={flight=LH152, from=CONV-3, to=BAY-3}}
+2025-11-07T12:31:35.216320500+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task DONE: Task{id='SIM-4', type=TRANSFER, status=DONE, payload={flight=LH966, from=CONV-4, to=BAY-4}} (dur=16 min)
+2025-11-07T12:31:35.829017500+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task DONE: Task{id='SIM-12', type=TRANSFER, status=DONE, payload={flight=LH152, from=CONV-3, to=BAY-3}} (dur=12 min)
+2025-11-07T12:35:21.411113900+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task RUNNING: Task{id='SIM-4', type=TRANSFER, status=RUNNING, payload={flight=LH490, from=CONV-3, to=BAY-5}}
+2025-11-07T12:35:23.012761900+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task DONE: Task{id='SIM-4', type=TRANSFER, status=DONE, payload={flight=LH490, from=CONV-3, to=BAY-5}} (dur=16 min)
+2025-11-07T12:39:55.255845200+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task RUNNING: Task{id='SIM-4', type=CHARGE, status=RUNNING, payload={flight=LH193}}
+2025-11-07T12:39:57.063841600+01:00 [INFO] [vehicle:TUG-04 | Tug 4] Task DONE: Task{id='SIM-4', type=CHARGE, status=DONE, payload={flight=LH193}} (dur=18 min)

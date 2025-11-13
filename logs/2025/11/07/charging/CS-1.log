@@ -1,0 +1,9 @@
+2025-11-07T12:31:28.709261700+01:00 [INFO] [charging:CS-1 | Charger 1] Task RUNNING: Task{id='T2', type=TRANSFER, status=RUNNING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:31:28.711261700+01:00 [INFO] [charging:CS-1 | Charger 1] Task DONE: Task{id='T2', type=TRANSFER, status=DONE, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:31:28.717261600+01:00 [INFO] [charging:CS-1 | Charger 1] Charging started for TUG-07
+2025-11-07T12:35:16.898935100+01:00 [INFO] [charging:CS-1 | Charger 1] Task RUNNING: Task{id='T2', type=TRANSFER, status=RUNNING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:35:16.902932800+01:00 [INFO] [charging:CS-1 | Charger 1] Task DONE: Task{id='T2', type=TRANSFER, status=DONE, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:35:16.914938900+01:00 [INFO] [charging:CS-1 | Charger 1] Charging started for TUG-07
+2025-11-07T12:39:50.102845300+01:00 [INFO] [charging:CS-1 | Charger 1] Task RUNNING: Task{id='T2', type=TRANSFER, status=RUNNING, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:39:50.103840800+01:00 [INFO] [charging:CS-1 | Charger 1] Task DONE: Task{id='T2', type=TRANSFER, status=DONE, payload={from=CONVEYOR-1, to=VEHICLE:TUG-07}}
+2025-11-07T12:39:50.107841400+01:00 [INFO] [charging:CS-1 | Charger 1] Charging started for TUG-07

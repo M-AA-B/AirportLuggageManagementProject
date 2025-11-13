@@ -1,0 +1,27 @@
+2025-11-13T19:50:45.692630600+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task RUNNING: Task{id='T1', type=LOAD, status=RUNNING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T19:50:45.694630700+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task DONE: Task{id='T1', type=LOAD, status=DONE, payload={flight=LH123, bag=BG998877}}
+2025-11-13T19:50:45.703633300+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Assigned LOAD LH123 bag=BG998877
+2025-11-13T19:59:05.378575100+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task RUNNING: Task{id='T1', type=LOAD, status=RUNNING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T19:59:05.381574800+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task DONE: Task{id='T1', type=LOAD, status=DONE, payload={flight=LH123, bag=BG998877}}
+2025-11-13T19:59:05.387574300+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Assigned LOAD LH123 bag=BG998877
+2025-11-13T20:10:48.922707900+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task RUNNING: Task{id='SIM-7', type=TRANSFER, status=RUNNING, payload={flight=LH990, from=CONV-1, to=BAY-4}}
+2025-11-13T20:10:50.123707300+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task DONE: Task{id='SIM-7', type=TRANSFER, status=DONE, payload={flight=LH990, from=CONV-1, to=BAY-4}} (dur=12 min)
+2025-11-13T20:10:50.336709100+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task RUNNING: Task{id='SIM-14', type=CHARGE, status=RUNNING, payload={flight=LH740}}
+2025-11-13T20:10:52.338716600+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task DONE: Task{id='SIM-14', type=CHARGE, status=DONE, payload={flight=LH740}} (dur=20 min)
+2025-11-13T20:11:49.551767800+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task RUNNING: Task{id='SIM-7', type=UNLOAD, status=RUNNING, payload={flight=LH464}}
+2025-11-13T20:11:50.954130700+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task DONE: Task{id='SIM-7', type=UNLOAD, status=DONE, payload={flight=LH464}} (dur=14 min)
+2025-11-13T20:11:51.445489400+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task RUNNING: Task{id='SIM-14', type=TRANSFER, status=RUNNING, payload={flight=LH986, from=CONV-1, to=BAY-3}}
+2025-11-13T20:11:52.246762500+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task DONE: Task{id='SIM-14', type=TRANSFER, status=DONE, payload={flight=LH986, from=CONV-1, to=BAY-3}} (dur=8 min)
+2025-11-13T20:26:07.556058900+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task RUNNING: Task{id='T1', type=LOAD, status=RUNNING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:26:07.557057600+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task DONE: Task{id='T1', type=LOAD, status=DONE, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:26:07.561057400+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Assigned LOAD LH123 bag=BG998877
+2025-11-13T20:36:59.445435600+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task RUNNING: Task{id='T1', type=LOAD, status=RUNNING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:36:59.446434700+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task DONE: Task{id='T1', type=LOAD, status=DONE, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:36:59.450436200+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Assigned LOAD LH123 bag=BG998877
+2025-11-13T20:37:12.983606400+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task RUNNING: Task{id='T1', type=LOAD, status=RUNNING, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:37:12.985608300+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Task DONE: Task{id='T1', type=LOAD, status=DONE, payload={flight=LH123, bag=BG998877}}
+2025-11-13T20:37:12.993605+01:00 [INFO] [vehicle:TUG-07 | Tug 07] Assigned LOAD LH123 bag=BG998877
+2025-11-13T20:44:24.766042200+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task RUNNING: Task{id='SIM-7', type=CHARGE, status=RUNNING, payload={flight=LH909}}
+2025-11-13T20:44:26.669239900+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task DONE: Task{id='SIM-7', type=CHARGE, status=DONE, payload={flight=LH909}} (dur=19 min)
+2025-11-13T20:44:26.672226300+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task RUNNING: Task{id='SIM-14', type=CHARGE, status=RUNNING, payload={flight=LH125}}
+2025-11-13T20:44:27.274635100+01:00 [INFO] [vehicle:TUG-07 | Tug 7] Task DONE: Task{id='SIM-14', type=CHARGE, status=DONE, payload={flight=LH125}} (dur=6 min)
